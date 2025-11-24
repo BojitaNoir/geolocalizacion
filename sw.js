@@ -2,11 +2,13 @@
 
 const CACHE_NAME = "geoloc-pwa-v1";
 const urlsToCache = [
-  "/",
-  "/index.html",
-  "/app.js",
-  "/manifest.webmanifest",
-  "/sw.js"
+  "./",
+  "index.html",
+  "app.js",
+  "manifest.webmanifest",
+  "sw.js",
+  "icon-192.png",
+  "icon-512.png"
 ];
 
 // Event: Install
